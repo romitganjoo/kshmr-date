@@ -1,6 +1,6 @@
 # Kashmiri Dating App
 
-A production-ready Tinder clone dating application built specifically for the Kashmiri Pandit community. This app supports up to 5000 users with full-featured dating capabilities including swiping, matching, and real-time chat.
+A production-ready dating application built specifically for the Kashmiri Pandit community. This app supports up to 5000 users with full-featured dating capabilities including swiping, matching, and real-time chat.
 
 ## 🚀 Features
 
